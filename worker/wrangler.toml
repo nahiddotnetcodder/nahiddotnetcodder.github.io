@@ -1,0 +1,17 @@
+name = "personal-portfolio-api"
+main = "index.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# Non-secret public repository identifiers & allowed frontend origins
+GITHUB_OWNER = "nahiddotnetcodder"
+GITHUB_REPO = "nahiddotnetcodder.github.io"
+GITHUB_BRANCH = "main"
+# Comma-separated list of allowed frontend origins (no trailing slash)
+ALLOWED_ORIGINS = "https://nahiddotnetcodder.github.io,http://localhost:5173"
+
+# Configure the following SENSITIVE values via Cloudflare Secrets (NEVER commit them):
+#   wrangler secret put GITHUB_TOKEN
+#   wrangler secret put ADMIN_USERNAME
+#   wrangler secret put ADMIN_PASSWORD_HASH   # Generate via: npm run hash-password
+#   wrangler secret put SESSION_SECRET        # 32+ char random string

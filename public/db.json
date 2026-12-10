@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "version": 2,
+    "updatedAt": "2026-12-10T17:33:42.924Z"
+  },
+  "personalInfo": {
+    "name": "Nahid Hasan",
+    "designation": "Software Engineer",
+    "tagline": "Designing resilient enterprise networks, streamlined IT operations, and secure infrastructure.",
+    "availability": "Available for Enterprise IT & Consulting",
+    "email": "nahid.rover25@gmail.com",
+    "phone": "+880 1700-000000",
+    "location": "Dhaka, Bangladesh",
+    "profileImage": "",
+    "resume": "",
+    "about": "Results-driven IT Executive with hands-on expertise in enterprise networking, Windows & Linux system administration, cybersecurity hardening, and IT service delivery. I partner with leadership and cross-functional teams to maintain high-availability infrastructure, modernize legacy workflows, and ensure secure, compliant technology operations."
+  },
+  "skills": [
+    {
+      "id": 1,
+      "name": "Enterprise Networking (TCP/IP, VLAN, VPN)",
+      "category": "Infrastructure",
+      "level": 92
+    },
+    {
+      "id": 2,
+      "name": "Windows & Linux System Administration",
+      "category": "Infrastructure",
+      "level": 88
+    },
+    {
+      "id": 3,
+      "name": "Active Directory & Microsoft 365",
+      "category": "Enterprise IT",
+      "level": 90
+    },
+    {
+      "id": 4,
+      "name": "Firewall & Endpoint Security",
+      "category": "Security",
+      "level": 84
+    },
+    {
+      "id": 5,
+      "name": "Virtualization (VMware / Hyper-V / Proxmox)",
+      "category": "Cloud & DevOps",
+      "level": 82
+    },
+    {
+      "id": 6,
+      "name": "Backup, Disaster Recovery & Monitoring",
+      "category": "Infrastructure",
+      "level": 86
+    },
+    {
+      "id": 7,
+      "name": "PowerShell & Bash Automation",
+      "category": "Automation",
+      "level": 78
+    },
+    {
+      "id": 8,
+      "name": "ITSM, Asset Management & SLA Operations",
+      "category": "Enterprise IT",
+      "level": 90
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "company": "Enterprise Tech Solutions Ltd.",
+      "position": "IT Executive",
+      "location": "Dhaka, Bangladesh",
+      "startDate": "2024",
+      "endDate": "Present",
+      "description": "Lead daily IT infrastructure operations, network reliability, and endpoint security across corporate offices.\n• Administer Active Directory, Microsoft 365 tenants, VLAN segmentation, and site-to-site VPNs with 99.9% uptime.\n• Implemented automated backup schedules and disaster recovery runbooks, cutting recovery time by 60%.\n• Standardized IT asset lifecycle tracking and SLA-based helpdesk workflows for 150+ corporate users."
+    },
+    {
+      "id": 2,
+      "company": "Digital Core Systems",
+      "position": "Junior Systems & Network Administrator",
+      "location": "Dhaka, Bangladesh",
+      "startDate": "2022",
+      "endDate": "2024",
+      "description": "Supported multi-branch LAN/WAN switching, firewall policies, and server maintenance.\n• Migrated on-premise mail and file servers to Microsoft 365 and SharePoint with zero data loss.\n• Configured centralized network monitoring dashboards (Zabbix/PRTG) for proactive incident alerts.\n• Hardened workstation baselines and conducted quarterly security awareness briefings."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Enterprise Branch Network Redesign",
+      "description": "Architected a segmented multi-VLAN corporate network with redundant dual-ISP failover, next-gen firewall rules, and encrypted site-to-site IPSec VPN tunnels connecting three regional offices.",
+      "image": "",
+      "tags": [
+        "VLAN",
+        "MikroTik",
+        "FortiGate",
+        "IPSec VPN",
+        "High Availability"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Automated Backup & Monitoring Stack",
+      "description": "Deployed centralized infrastructure observability with real-time SNMP/WMI alerting, automated off-site incremental backups, and PowerShell health checks across 25+ production servers.",
+      "image": "",
+      "tags": [
+        "Zabbix",
+        "PowerShell",
+        "Linux",
+        "Disaster Recovery"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Zero-Database Dynamic Portfolio CMS",
+      "description": "Built a GitHub Pages personal portfolio with a secure Cloudflare Workers Admin API that updates structured JSON data and media assets directly via the GitHub Contents API.",
+      "image": "",
+      "tags": [
+        "React",
+        "Tailwind CSS",
+        "Cloudflare Workers",
+        "GitHub API"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "institution": "University of Dhaka / National University",
+      "degree": "Bachelor of Science (B.Sc.)",
+      "field": "Computer Science & Engineering",
+      "startDate": "2018",
+      "endDate": "2022",
+      "grade": "",
+      "description": "Focused on computer networks, operating systems, database management, and information security."
+    }
+  ],
+  "certifications": [
+    {
+      "id": 1,
+      "title": "Cisco Certified Network Associate (CCNA)",
+      "issuer": "Cisco",
+      "issueDate": "2024",
+      "expiryDate": "2027",
+      "credentialId": "",
+      "credentialUrl": "https://www.cisco.com/go/verifycertificate",
+      "image": ""
+    },
+    {
+      "id": 2,
+      "title": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+      "issuer": "Microsoft",
+      "issueDate": "2023",
+      "expiryDate": "",
+      "credentialId": "",
+      "credentialUrl": "https://learn.microsoft.com/en-us/credentials/",
+      "image": ""
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": 1,
+      "platform": "LinkedIn",
+      "label": "LinkedIn",
+      "url": "https://linkedin.com"
+    },
+    {
+      "id": 2,
+      "platform": "GitHub",
+      "label": "GitHub",
+      "url": "https://github.com"
+    },
+    {
+      "id": 3,
+      "platform": "Email",
+      "label": "Email",
+      "url": "mailto:nahid@example.com"
+    }
+  ]
+}
