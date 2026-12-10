@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 2,
-    "updatedAt": "2026-12-10T18:30:00.000Z"
+    "version": 3,
+    "updatedAt": "2026-12-10T19:09:02.831Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
@@ -11,7 +11,7 @@
     "email": "nahid.rover25@gmail.com",
     "phone": "+880 1757-944455",
     "location": "Gulshan-2, Dhaka, Bangladesh",
-    "profileImage": "",
+    "profileImage": "/uploads/profile/whatsapp-image-2026-12-11-at-1-00-28-am-1796929734918-u7yci0.jpg",
     "resume": "",
     "about": "Results-oriented Software Engineer with 3+ years of hands-on production experience building enterprise-grade software using C#, ASP.NET Core, ASP.NET Framework, RESTful Web APIs, and WinForms. I specialize in end-to-end business systems including VAT Management, Restaurant & Hotel ERP, Point of Sales (POS), Inventory, Accounting, and HR modules.\n\nPassionate about clean, maintainable code and scalable architecture — applying Repository Pattern, CQRS, Dapper, Entity Framework Core, and optimized Microsoft SQL Server queries alongside modern Angular, AngularJS, TypeScript, and responsive UI engineering."
   },
@@ -127,7 +127,15 @@
       "title": "VAT Management Software",
       "description": "Enterprise VAT Management System built with ASP.NET Framework and AngularJS. Covers end-to-end Sales Management, Inventory Management, Material Management, Accounting & Finance, General Setup, VAT Compliance, and Report Management backed by Dapper and MSSQL Server.",
       "image": "",
-      "tags": ["ASP.NET Framework", "C#", "AngularJS", "MSSQL Server", "Dapper", "AutoMapper", "Bootstrap"],
+      "tags": [
+        "ASP.NET Framework",
+        "C#",
+        "AngularJS",
+        "MSSQL Server",
+        "Dapper",
+        "AutoMapper",
+        "Bootstrap"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": true
@@ -137,7 +145,16 @@
       "title": "Hotel Management System",
       "description": "Comprehensive web-based Hotel ERP engineered on ASP.NET Core 6.0 Web API & MVC. Integrates Front Office, Housekeeping, Restaurant Sales, Store & Inventory, Human Resource (HR), Banquet, Sales & Marketing, Accounting, and Recipe Management.",
       "image": "",
-      "tags": ["ASP.NET Core 6.0", "Web API", "MVC", "MSSQL Server", "LINQ", "JavaScript", "Ajax", "Bootstrap"],
+      "tags": [
+        "ASP.NET Core 6.0",
+        "Web API",
+        "MVC",
+        "MSSQL Server",
+        "LINQ",
+        "JavaScript",
+        "Ajax",
+        "Bootstrap"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": true
@@ -147,7 +164,15 @@
       "title": "Restaurant ERP System",
       "description": "Full-stack Restaurant ERP built with ASP.NET Core 6.0 MVC and SQL Server to optimize inventory efficiency and profitability. Features role-based authentication, POS, HR, Recipe Manager, Admin Layout, Ajax CRUD with image uploads, payment workflows, and RDLC reporting.",
       "image": "",
-      "tags": ["ASP.NET Core 6.0", "MVC", "MSSQL Server", "LINQ", "RDLC Report", "Ajax", "Bootstrap"],
+      "tags": [
+        "ASP.NET Core 6.0",
+        "MVC",
+        "MSSQL Server",
+        "LINQ",
+        "RDLC Report",
+        "Ajax",
+        "Bootstrap"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": true
@@ -157,7 +182,14 @@
       "title": "Restaurant POS (Desktop)",
       "description": "High-speed Windows desktop Point of Sales software built with .NET WinForms v4.8 and MSSQL Server. Handles product stock tracking, customer types, table selection, re-order and cancellation workflows, Kitchen Display, role-wise menu permissions, CRM, payments, and sales reporting.",
       "image": "",
-      "tags": ["C#", "WinForms 4.8", "MSSQL Server", "POS", "CRM", "Reporting"],
+      "tags": [
+        "C#",
+        "WinForms 4.8",
+        "MSSQL Server",
+        "POS",
+        "CRM",
+        "Reporting"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": false
@@ -167,7 +199,13 @@
       "title": "Code Technologies — Corporate Website",
       "description": "Official corporate website designed and developed for Code Technologies showcasing company profile, mission & vision, software services, and contact portals with a clean responsive layout.",
       "image": "",
-      "tags": ["HTML5", "CSS3", "Bootstrap", "JavaScript", "Frontend"],
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "Bootstrap",
+        "JavaScript",
+        "Frontend"
+      ],
       "liveUrl": "https://codetech.com.bd/",
       "githubUrl": "",
       "featured": false
@@ -177,7 +215,14 @@
       "title": "Produstry — Construction Web Portal",
       "description": "Responsive building construction business website crafted with raw JavaScript and jQuery plugins featuring animated counters, interactive Slick Slider showcases, and modern UI sections.",
       "image": "",
-      "tags": ["HTML5", "CSS3", "JavaScript", "jQuery", "Slick Slider", "Frontend"],
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "jQuery",
+        "Slick Slider",
+        "Frontend"
+      ],
       "liveUrl": "https://nahiddotnetcodder.github.io/Produstry/",
       "githubUrl": "https://github.com/nahiddotnetcodder/Produstry",
       "featured": false
@@ -187,7 +232,14 @@
       "title": "Bishal Tours & Travels",
       "description": "Responsive travel and tour booking showcase website built with HTML5, CSS3, Bootstrap, JavaScript, and jQuery for exploring destinations and travel packages.",
       "image": "",
-      "tags": ["HTML5", "CSS3", "Bootstrap", "JavaScript", "jQuery", "Frontend"],
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "Bootstrap",
+        "JavaScript",
+        "jQuery",
+        "Frontend"
+      ],
       "liveUrl": "https://nahiddotnetcodder.github.io/Tours-Travel/",
       "githubUrl": "https://github.com/nahiddotnetcodder/Tours-Travel",
       "featured": false
