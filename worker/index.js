@@ -185,7 +185,7 @@ function buildCorsHeaders(origin, env) {
     headers['Access-Control-Allow-Origin'] = origin;
     headers['Access-Control-Allow-Credentials'] = 'true';
     headers['Access-Control-Allow-Methods'] = 'GET, POST, PUT, DELETE, OPTIONS';
-    headers['Access-Control-Allow-Headers'] = 'Content-Type, Accept';
+    headers['Access-Control-Allow-Headers'] = 'Content-Type, Accept, Authorization';
   }
   return headers;
 }
@@ -260,6 +260,7 @@ async function handleLogin(request, env, corsHeaders) {
       username: env.ADMIN_USERNAME,
       expiresAt: new Date(expSec * 1000).toISOString(),
       mode: 'production',
+      token,
     },
     200,
     headers
@@ -309,7 +310,13 @@ async function signSession(payload, secret) {
 async function verifySession(request, env) {
   if (!env.SESSION_SECRET) return null;
   const cookies = parseCookies(request.headers.get('Cookie') || '');
-  const rawToken = cookies[COOKIE_NAME];
+  let rawToken = cookies[COOKIE_NAME];
+  if (!rawToken) {
+    const authHeader = request.headers.get('Authorization') || '';
+    if (authHeader.startsWith('Bearer ')) {
+      rawToken = authHeader.slice(7).trim();
+    }
+  }
   if (!rawToken) return null;
 
   const dotIdx = rawToken.indexOf('.');

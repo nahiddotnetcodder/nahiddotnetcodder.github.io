@@ -10,6 +10,25 @@ export class ApiError extends Error {
   }
 }
 
+const SESSION_TOKEN_KEY = 'portfolio_admin_token';
+
+function getStoredToken() {
+  try {
+    return window.sessionStorage.getItem(SESSION_TOKEN_KEY) || '';
+  } catch {
+    return '';
+  }
+}
+
+function setStoredToken(token) {
+  try {
+    if (token) window.sessionStorage.setItem(SESSION_TOKEN_KEY, token);
+    else window.sessionStorage.removeItem(SESSION_TOKEN_KEY);
+  } catch {
+    // Ignore storage restriction
+  }
+}
+
 async function apiRequest(path, options = {}) {
   if (!isWorkerConfigured()) {
     throw new ApiError(
@@ -20,9 +39,11 @@ async function apiRequest(path, options = {}) {
 
   const base = getApiBaseUrl();
   const url = `${base}${path}`;
+  const storedToken = getStoredToken();
 
   const headers = {
     Accept: 'application/json',
+    ...(storedToken ? { Authorization: `Bearer ${storedToken}` } : {}),
     ...(options.body && !(options.body instanceof FormData)
       ? { 'Content-Type': 'application/json' }
       : {}),
@@ -65,18 +86,29 @@ async function apiRequest(path, options = {}) {
 
 export const authApi = {
   async login({ username, password }) {
-    return apiRequest('/api/auth/login', {
+    const res = await apiRequest('/api/auth/login', {
       method: 'POST',
       body: JSON.stringify({ username, password }),
     });
+    if (res?.token) setStoredToken(res.token);
+    return res;
   },
 
   async getSession() {
-    return apiRequest('/api/auth/session', { method: 'GET' });
+    try {
+      return await apiRequest('/api/auth/session', { method: 'GET' });
+    } catch (err) {
+      if (err?.status === 401) setStoredToken('');
+      throw err;
+    }
   },
 
   async logout() {
-    return apiRequest('/api/auth/logout', { method: 'POST' });
+    try {
+      return await apiRequest('/api/auth/logout', { method: 'POST' });
+    } finally {
+      setStoredToken('');
+    }
   },
 };
 

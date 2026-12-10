@@ -1,6 +1,7 @@
 name = "personal-portfolio-api"
 main = "index.js"
 compatibility_date = "2024-11-01"
+account_id = "3ba0a6c8c70b53284ced05c40d1a0c44"
 
 [vars]
 # Non-secret public repository identifiers & allowed frontend origins
