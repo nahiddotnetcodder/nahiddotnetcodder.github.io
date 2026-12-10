@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Menu, X, Sun, Moon, ShieldCheck, Terminal } from 'lucide-react';
+import { Menu, X, Sun, Moon, Terminal } from 'lucide-react';
 import { smoothScrollToId } from './motion/SmoothScroll';
 
 const NAV_ITEMS = [
@@ -132,17 +131,6 @@ export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false 
             {isDark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
 
-          {!previewMode && (
-            <Link
-              to="/admin"
-              className="hidden items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 font-mono text-xs font-semibold text-slate-700 transition hover:border-brand-400 hover:text-brand-700 sm:inline-flex dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500/50 dark:hover:text-brand-300"
-              title="Open Admin Panel"
-            >
-              <ShieldCheck className="h-3.5 w-3.5 text-brand-600 dark:text-brand-400" />
-              Admin
-            </Link>
-          )}
-
           <button
             type="button"
             onClick={() => setMenuOpen((prev) => !prev)}
@@ -175,18 +163,6 @@ export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false 
               </li>
             ))}
           </ul>
-          {!previewMode && (
-            <div className="mt-3 border-t border-slate-200 pt-3 dark:border-slate-800">
-              <Link
-                to="/admin"
-                onClick={() => setMenuOpen(false)}
-                className="btn-secondary w-full justify-center py-2 font-mono text-xs"
-              >
-                <ShieldCheck className="h-4 w-4 text-brand-600 dark:text-brand-400" />
-                Admin Panel
-              </Link>
-            </div>
-          )}
         </div>
       )}
     </header>

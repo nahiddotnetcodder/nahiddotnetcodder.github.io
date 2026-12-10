@@ -1,8 +1,6 @@
-import { Link } from 'react-router-dom';
-import { Lock } from 'lucide-react';
 import { SocialIcon } from './ui/SocialIcon';
 
-export function Footer({ data, previewMode = false }) {
+export function Footer({ data }) {
   const info = data?.personalInfo || {};
   const socialLinks = data?.socialLinks || [];
   const year = new Date().getFullYear();
@@ -44,17 +42,6 @@ export function Footer({ data, previewMode = false }) {
                 <SocialIcon platform={link.platform || link.label} className="h-4 w-4" />
               </a>
             ))}
-
-            {!previewMode && (
-              <Link
-                to="/login"
-                className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 px-3.5 py-2 font-mono text-xs font-medium text-slate-500 transition hover:border-brand-400 hover:text-slate-900 dark:border-slate-700 dark:text-slate-400 dark:hover:text-white"
-                title="Admin Login"
-              >
-                <Lock className="h-3.5 w-3.5" />
-                Admin
-              </Link>
-            )}
           </div>
         </div>
       </div>
