@@ -30,7 +30,7 @@ export function PreviewModal({ open, onClose, data, isDark, toggleTheme }) {
       {/* Scrollable full portfolio render */}
       <div className="flex-1 overflow-y-auto bg-slate-50 dark:bg-slate-950">
         <PublicLayout data={data} isDark={isDark} toggleTheme={toggleTheme} previewMode>
-          <PortfolioSections data={data} />
+          <PortfolioSections data={data} previewMode />
         </PublicLayout>
       </div>
     </div>

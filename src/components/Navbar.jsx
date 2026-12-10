@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
 import { Menu, X, Sun, Moon, ShieldCheck, Terminal } from 'lucide-react';
+import { smoothScrollToId } from './motion/SmoothScroll';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Home', num: '00' },
@@ -47,10 +49,7 @@ export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false 
   function scrollToSection(sectionId) {
     setMenuOpen(false);
     setActiveId(sectionId);
-    const el = document.getElementById(sectionId);
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    smoothScrollToId(sectionId);
   }
 
   const name = personalInfo?.name || 'Nahid Hasan';
@@ -98,12 +97,19 @@ export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false 
                 <button
                   type="button"
                   onClick={() => scrollToSection(item.id)}
-                  className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 font-mono text-xs font-medium transition ${
+                  className={`relative inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 font-mono text-xs font-medium transition ${
                     active
-                      ? 'bg-brand-50 text-brand-700 dark:bg-brand-500/15 dark:text-brand-300'
-                      : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800/70 dark:hover:text-white'
+                      ? 'text-brand-700 dark:text-brand-300'
+                      : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
                   }`}
                 >
+                  {active && (
+                    <motion.span
+                      layoutId="nav-active-pill"
+                      transition={{ type: 'spring', stiffness: 360, damping: 32 }}
+                      className="absolute inset-0 -z-10 rounded-lg bg-brand-50 dark:bg-brand-500/15"
+                    />
+                  )}
                   <span className="text-[10px] text-cyan-600/80 dark:text-cyan-400/80">
                     {item.num}.
                   </span>
