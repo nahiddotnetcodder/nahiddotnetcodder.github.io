@@ -6,9 +6,10 @@ export function Education({ education = [] }) {
     <section id="education" className="section-padding border-t border-slate-200/70 dark:border-slate-800/70">
       <div className="container-wide">
         <SectionHeading
-          eyebrow="Academic Background"
-          title="Education"
-          subtitle="Formal academic degrees and foundational training in computer science and technology."
+          index="05."
+          eyebrow="Education.cs"
+          title="Education & Academic Track"
+          subtitle="Computer Science & Engineering foundation backing enterprise software development."
         />
 
         {education.length === 0 ? (

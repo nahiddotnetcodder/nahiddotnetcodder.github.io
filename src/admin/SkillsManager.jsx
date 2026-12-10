@@ -4,13 +4,12 @@ import { ConfirmDialog } from '../components/ui/ConfirmDialog';
 import { getNextId, moveArrayItem } from '../utils/validation';
 
 const DEFAULT_CATEGORIES = [
-  'Infrastructure',
-  'Enterprise IT',
-  'Security',
-  'Cloud & DevOps',
-  'Automation',
-  'Technical',
-  'Management',
+  'Backend & .NET',
+  'Database & ORM',
+  'Architecture',
+  'Frontend & UI',
+  'Reporting & Tools',
+  'DevOps & Cloud',
 ];
 
 const EMPTY_FORM = { name: '', category: 'Technical', level: 80 };

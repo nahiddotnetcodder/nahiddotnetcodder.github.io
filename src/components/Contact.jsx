@@ -46,9 +46,10 @@ export function Contact({ data }) {
     <section id="contact" className="section-padding border-t border-slate-200/70 dark:border-slate-800/70">
       <div className="container-wide">
         <SectionHeading
-          eyebrow="Contact"
-          title="Let's Connect"
-          subtitle="Reach out directly regarding enterprise IT roles, infrastructure consulting, or collaboration."
+          index="07."
+          eyebrow="ContactController.cs"
+          title="Get in Touch"
+          subtitle="Open to discussing ASP.NET Core engineering roles, enterprise software architecture, and freelance projects."
         />
 
         <div className="grid gap-8 lg:grid-cols-12">

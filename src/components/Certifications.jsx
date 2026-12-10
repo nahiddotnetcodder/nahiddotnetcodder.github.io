@@ -14,9 +14,10 @@ export function Certifications({ certifications = [] }) {
     >
       <div className="container-wide">
         <SectionHeading
-          eyebrow="Credentials"
-          title="Certifications & Licenses"
-          subtitle="Industry-recognized certifications validating networking, cloud, and security expertise."
+          index="06."
+          eyebrow="Certifications.json"
+          title="Professional Training & Certifications"
+          subtitle="Specialized .NET, C#, responsive web engineering, and nationally recognized credentials."
         />
 
         {certifications.length === 0 ? (

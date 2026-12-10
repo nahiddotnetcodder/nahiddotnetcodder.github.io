@@ -1,190 +1,296 @@
 {
   "meta": {
     "version": 2,
-    "updatedAt": "2026-12-10T17:33:42.924Z"
+    "updatedAt": "2026-12-10T18:30:00.000Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
-    "designation": "Software Engineer",
-    "tagline": "Designing resilient enterprise networks, streamlined IT operations, and secure infrastructure.",
-    "availability": "Available for Enterprise IT & Consulting",
+    "designation": "Software Engineer (ASP.NET Core & Full-Stack .NET)",
+    "tagline": "Architecting scalable enterprise ERP, VAT, POS, and web applications with C#, ASP.NET Core, Web API, MSSQL Server, Dapper, and Angular.",
+    "availability": "Software Engineer @ UY Systems Ltd · 3+ Years .NET Experience",
     "email": "nahid.rover25@gmail.com",
-    "phone": "+880 1700-000000",
-    "location": "Dhaka, Bangladesh",
+    "phone": "+880 1757-944455",
+    "location": "Gulshan-2, Dhaka, Bangladesh",
     "profileImage": "",
     "resume": "",
-    "about": "Results-driven IT Executive with hands-on expertise in enterprise networking, Windows & Linux system administration, cybersecurity hardening, and IT service delivery. I partner with leadership and cross-functional teams to maintain high-availability infrastructure, modernize legacy workflows, and ensure secure, compliant technology operations."
+    "about": "Results-oriented Software Engineer with 3+ years of hands-on production experience building enterprise-grade software using C#, ASP.NET Core, ASP.NET Framework, RESTful Web APIs, and WinForms. I specialize in end-to-end business systems including VAT Management, Restaurant & Hotel ERP, Point of Sales (POS), Inventory, Accounting, and HR modules.\n\nPassionate about clean, maintainable code and scalable architecture — applying Repository Pattern, CQRS, Dapper, Entity Framework Core, and optimized Microsoft SQL Server queries alongside modern Angular, AngularJS, TypeScript, and responsive UI engineering."
   },
   "skills": [
     {
       "id": 1,
-      "name": "Enterprise Networking (TCP/IP, VLAN, VPN)",
-      "category": "Infrastructure",
+      "name": "C# & .NET Ecosystem",
+      "category": "Backend & .NET",
       "level": 92
     },
     {
       "id": 2,
-      "name": "Windows & Linux System Administration",
-      "category": "Infrastructure",
-      "level": 88
+      "name": "ASP.NET Core (MVC & Web API)",
+      "category": "Backend & .NET",
+      "level": 90
     },
     {
       "id": 3,
-      "name": "Active Directory & Microsoft 365",
-      "category": "Enterprise IT",
+      "name": "ASP.NET Framework & RESTful APIs",
+      "category": "Backend & .NET",
       "level": 90
     },
     {
       "id": 4,
-      "name": "Firewall & Endpoint Security",
-      "category": "Security",
+      "name": "WinForms (.NET Desktop POS)",
+      "category": "Backend & .NET",
       "level": 84
     },
     {
       "id": 5,
-      "name": "Virtualization (VMware / Hyper-V / Proxmox)",
-      "category": "Cloud & DevOps",
-      "level": 82
+      "name": "Microsoft SQL Server (MSSQL)",
+      "category": "Database & ORM",
+      "level": 90
     },
     {
       "id": 6,
-      "name": "Backup, Disaster Recovery & Monitoring",
-      "category": "Infrastructure",
-      "level": 86
+      "name": "Dapper, ADO.NET & EF Core / LINQ",
+      "category": "Database & ORM",
+      "level": 88
     },
     {
       "id": 7,
-      "name": "PowerShell & Bash Automation",
-      "category": "Automation",
-      "level": 78
+      "name": "MongoDB",
+      "category": "Database & ORM",
+      "level": 72
     },
     {
       "id": 8,
-      "name": "ITSM, Asset Management & SLA Operations",
-      "category": "Enterprise IT",
+      "name": "Repository Pattern & CQRS Architecture",
+      "category": "Architecture",
+      "level": 86
+    },
+    {
+      "id": 9,
+      "name": "Authentication & Role-Based Authorization",
+      "category": "Architecture",
+      "level": 88
+    },
+    {
+      "id": 10,
+      "name": "Angular & AngularJS",
+      "category": "Frontend & UI",
+      "level": 85
+    },
+    {
+      "id": 11,
+      "name": "JavaScript, TypeScript, jQuery & Ajax",
+      "category": "Frontend & UI",
+      "level": 88
+    },
+    {
+      "id": 12,
+      "name": "HTML5, CSS3, SASS/SCSS, Bootstrap & Tailwind",
+      "category": "Frontend & UI",
       "level": 90
+    },
+    {
+      "id": 13,
+      "name": "RDLC, Crystal & HTML Reporting",
+      "category": "Reporting & Tools",
+      "level": 86
+    },
+    {
+      "id": 14,
+      "name": "Git, GitHub, Visual Studio & AutoMapper",
+      "category": "Reporting & Tools",
+      "level": 85
     }
   ],
   "experience": [
     {
       "id": 1,
-      "company": "Enterprise Tech Solutions Ltd.",
-      "position": "IT Executive",
+      "company": "UY Systems Ltd",
+      "position": "Software Engineer",
       "location": "Dhaka, Bangladesh",
-      "startDate": "2024",
+      "startDate": "Jan 2024",
       "endDate": "Present",
-      "description": "Lead daily IT infrastructure operations, network reliability, and endpoint security across corporate offices.\n• Administer Active Directory, Microsoft 365 tenants, VLAN segmentation, and site-to-site VPNs with 99.9% uptime.\n• Implemented automated backup schedules and disaster recovery runbooks, cutting recovery time by 60%.\n• Standardized IT asset lifecycle tracking and SLA-based helpdesk workflows for 150+ corporate users."
+      "description": "Develop and maintain enterprise VAT Management and business applications across the full .NET stack.\n• Engineer backend services and desktop/web modules using ASP.NET Framework, Web API, AngularJS, and WinForms.\n• Deliver core business modules including Sales Management, Inventory Management, Material Management, Accounting, and VAT Compliance.\n• Architect clean, high-performance data layers combining the Repository Pattern with Dapper and MSSQL Server.\n• Build responsive, user-friendly interfaces with AngularJS, HTML5, and Bootstrap 4/5 aligned with client workflows."
     },
     {
       "id": 2,
-      "company": "Digital Core Systems",
-      "position": "Junior Systems & Network Administrator",
+      "company": "Code Technologies",
+      "position": "Junior .NET Programmer",
       "location": "Dhaka, Bangladesh",
-      "startDate": "2022",
-      "endDate": "2024",
-      "description": "Supported multi-branch LAN/WAN switching, firewall policies, and server maintenance.\n• Migrated on-premise mail and file servers to Microsoft 365 and SharePoint with zero data loss.\n• Configured centralized network monitoring dashboards (Zabbix/PRTG) for proactive incident alerts.\n• Hardened workstation baselines and conducted quarterly security awareness briefings."
+      "startDate": "Nov 2022",
+      "endDate": "Dec 2023",
+      "description": "Contributed to full-stack enterprise web applications using ASP.NET Core 6.0, Web API, and MVC.\n• Built production modules for HR, Point of Sales (POS), Accounting, Front Office, Housekeeping, Banquet, Sales & Marketing, and Recipe Manager.\n• Implemented secure Authentication & Role-Based Authorization alongside CQRS and Repository Pattern architectures.\n• Developed dynamic enterprise reports using Crystal Reports, RDLC Reports, and custom HTML Reporting.\n• Crafted frontend modules and interactive features using Angular, HTML5, Bootstrap 5, JavaScript, and Ajax."
     }
   ],
   "projects": [
     {
       "id": 1,
-      "title": "Enterprise Branch Network Redesign",
-      "description": "Architected a segmented multi-VLAN corporate network with redundant dual-ISP failover, next-gen firewall rules, and encrypted site-to-site IPSec VPN tunnels connecting three regional offices.",
+      "title": "VAT Management Software",
+      "description": "Enterprise VAT Management System built with ASP.NET Framework and AngularJS. Covers end-to-end Sales Management, Inventory Management, Material Management, Accounting & Finance, General Setup, VAT Compliance, and Report Management backed by Dapper and MSSQL Server.",
       "image": "",
-      "tags": [
-        "VLAN",
-        "MikroTik",
-        "FortiGate",
-        "IPSec VPN",
-        "High Availability"
-      ],
+      "tags": ["ASP.NET Framework", "C#", "AngularJS", "MSSQL Server", "Dapper", "AutoMapper", "Bootstrap"],
       "liveUrl": "",
       "githubUrl": "",
       "featured": true
     },
     {
       "id": 2,
-      "title": "Automated Backup & Monitoring Stack",
-      "description": "Deployed centralized infrastructure observability with real-time SNMP/WMI alerting, automated off-site incremental backups, and PowerShell health checks across 25+ production servers.",
+      "title": "Hotel Management System",
+      "description": "Comprehensive web-based Hotel ERP engineered on ASP.NET Core 6.0 Web API & MVC. Integrates Front Office, Housekeeping, Restaurant Sales, Store & Inventory, Human Resource (HR), Banquet, Sales & Marketing, Accounting, and Recipe Management.",
       "image": "",
-      "tags": [
-        "Zabbix",
-        "PowerShell",
-        "Linux",
-        "Disaster Recovery"
-      ],
+      "tags": ["ASP.NET Core 6.0", "Web API", "MVC", "MSSQL Server", "LINQ", "JavaScript", "Ajax", "Bootstrap"],
       "liveUrl": "",
       "githubUrl": "",
       "featured": true
     },
     {
       "id": 3,
-      "title": "Zero-Database Dynamic Portfolio CMS",
-      "description": "Built a GitHub Pages personal portfolio with a secure Cloudflare Workers Admin API that updates structured JSON data and media assets directly via the GitHub Contents API.",
+      "title": "Restaurant ERP System",
+      "description": "Full-stack Restaurant ERP built with ASP.NET Core 6.0 MVC and SQL Server to optimize inventory efficiency and profitability. Features role-based authentication, POS, HR, Recipe Manager, Admin Layout, Ajax CRUD with image uploads, payment workflows, and RDLC reporting.",
       "image": "",
-      "tags": [
-        "React",
-        "Tailwind CSS",
-        "Cloudflare Workers",
-        "GitHub API"
-      ],
+      "tags": ["ASP.NET Core 6.0", "MVC", "MSSQL Server", "LINQ", "RDLC Report", "Ajax", "Bootstrap"],
       "liveUrl": "",
       "githubUrl": "",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Restaurant POS (Desktop)",
+      "description": "High-speed Windows desktop Point of Sales software built with .NET WinForms v4.8 and MSSQL Server. Handles product stock tracking, customer types, table selection, re-order and cancellation workflows, Kitchen Display, role-wise menu permissions, CRM, payments, and sales reporting.",
+      "image": "",
+      "tags": ["C#", "WinForms 4.8", "MSSQL Server", "POS", "CRM", "Reporting"],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "Code Technologies — Corporate Website",
+      "description": "Official corporate website designed and developed for Code Technologies showcasing company profile, mission & vision, software services, and contact portals with a clean responsive layout.",
+      "image": "",
+      "tags": ["HTML5", "CSS3", "Bootstrap", "JavaScript", "Frontend"],
+      "liveUrl": "https://codetech.com.bd/",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "Produstry — Construction Web Portal",
+      "description": "Responsive building construction business website crafted with raw JavaScript and jQuery plugins featuring animated counters, interactive Slick Slider showcases, and modern UI sections.",
+      "image": "",
+      "tags": ["HTML5", "CSS3", "JavaScript", "jQuery", "Slick Slider", "Frontend"],
+      "liveUrl": "https://nahiddotnetcodder.github.io/Produstry/",
+      "githubUrl": "https://github.com/nahiddotnetcodder/Produstry",
+      "featured": false
+    },
+    {
+      "id": 7,
+      "title": "Bishal Tours & Travels",
+      "description": "Responsive travel and tour booking showcase website built with HTML5, CSS3, Bootstrap, JavaScript, and jQuery for exploring destinations and travel packages.",
+      "image": "",
+      "tags": ["HTML5", "CSS3", "Bootstrap", "JavaScript", "jQuery", "Frontend"],
+      "liveUrl": "https://nahiddotnetcodder.github.io/Tours-Travel/",
+      "githubUrl": "https://github.com/nahiddotnetcodder/Tours-Travel",
       "featured": false
     }
   ],
   "education": [
     {
       "id": 1,
-      "institution": "University of Dhaka / National University",
-      "degree": "Bachelor of Science (B.Sc.)",
+      "institution": "Dhaka International University",
+      "degree": "B.Sc. in Engineering",
       "field": "Computer Science & Engineering",
-      "startDate": "2018",
-      "endDate": "2022",
-      "grade": "",
-      "description": "Focused on computer networks, operating systems, database management, and information security."
+      "startDate": "2023",
+      "endDate": "Present",
+      "grade": "Session 2023–24",
+      "description": "Pursuing Bachelor of Science in Computer Science & Engineering with focus on software architecture, algorithms, and enterprise systems."
+    },
+    {
+      "id": 2,
+      "institution": "Rajshahi Polytechnic Institute",
+      "degree": "Diploma in Engineering",
+      "field": "Computer Technology",
+      "startDate": "2016",
+      "endDate": "2020",
+      "grade": "CGPA: 3.72 / 4.00",
+      "description": "Completed 4-year Diploma in Computer Technology covering programming fundamentals, relational databases, web development, and software engineering."
+    },
+    {
+      "id": 3,
+      "institution": "Pirgonj High School",
+      "degree": "Secondary / Higher Secondary Certificate",
+      "field": "Science",
+      "startDate": "2015",
+      "endDate": "2016",
+      "grade": "GPA: 5.00 / 5.00",
+      "description": "Achieved perfect GPA 5.00 out of 5.00 in the Science division."
     }
   ],
   "certifications": [
     {
       "id": 1,
-      "title": "Cisco Certified Network Associate (CCNA)",
-      "issuer": "Cisco",
-      "issueDate": "2024",
-      "expiryDate": "2027",
+      "title": "Enterprise Systems Analysis & Design (ASP.NET with C#)",
+      "issuer": "IsDB-BISEW (Agargaon, Dhaka)",
+      "issueDate": "2021",
+      "expiryDate": "",
       "credentialId": "",
-      "credentialUrl": "https://www.cisco.com/go/verifycertificate",
+      "credentialUrl": "https://www.isdb-bisew.org/",
       "image": ""
     },
     {
       "id": 2,
-      "title": "Microsoft Certified: Azure Fundamentals (AZ-900)",
-      "issuer": "Microsoft",
-      "issueDate": "2023",
+      "title": "Responsive Web Design",
+      "issuer": "Creative IT Institute (Dhanmondi, Dhaka)",
+      "issueDate": "2021",
       "expiryDate": "",
       "credentialId": "",
-      "credentialUrl": "https://learn.microsoft.com/en-us/credentials/",
+      "credentialUrl": "",
+      "image": ""
+    },
+    {
+      "id": 3,
+      "title": "NTVQF Level-1 Certification",
+      "issuer": "Bangladesh Technical Education Board (BTEB)",
+      "issueDate": "2018",
+      "expiryDate": "",
+      "credentialId": "",
+      "credentialUrl": "",
+      "image": ""
+    },
+    {
+      "id": 4,
+      "title": "ASP.NET Core & Angular Full-Stack Development",
+      "issuer": "Udemy",
+      "issueDate": "2022",
+      "expiryDate": "",
+      "credentialId": "",
+      "credentialUrl": "",
       "image": ""
     }
   ],
   "socialLinks": [
     {
       "id": 1,
-      "platform": "LinkedIn",
-      "label": "LinkedIn",
-      "url": "https://linkedin.com"
+      "platform": "GitHub",
+      "label": "GitHub",
+      "url": "https://github.com/nahiddotnetcodder"
     },
     {
       "id": 2,
-      "platform": "GitHub",
-      "label": "GitHub",
-      "url": "https://github.com"
+      "platform": "Email",
+      "label": "Email",
+      "url": "mailto:nahid.rover25@gmail.com"
     },
     {
       "id": 3,
-      "platform": "Email",
-      "label": "Email",
-      "url": "mailto:nahid@example.com"
+      "platform": "Phone",
+      "label": "Call",
+      "url": "tel:+8801757944455"
+    },
+    {
+      "id": 4,
+      "platform": "Website",
+      "label": "Portfolio",
+      "url": "https://nahiddotnetcodder.github.io"
     }
   ]
 }

@@ -10,23 +10,25 @@ export default {
         mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       colors: {
+        // Signature .NET / Indigo-Violet engineering palette
         brand: {
-          50: '#eef6ff',
-          100: '#d9eaff',
-          200: '#bcdaff',
-          300: '#8ec4ff',
-          400: '#59a3ff',
-          500: '#337eff',
-          600: '#1c5df5',
-          700: '#1548e1',
-          800: '#183bb6',
-          900: '#19368f',
-          950: '#142257',
+          50: '#f3f1ff',
+          100: '#e9e5ff',
+          200: '#d5cdff',
+          300: '#b7a6ff',
+          400: '#9375ff',
+          500: '#7147ff',
+          600: '#5b2ee6',
+          700: '#512bd4',
+          800: '#4223b0',
+          900: '#37208f',
+          950: '#201160',
         },
       },
       animation: {
         'fade-in': 'fadeIn 0.45s ease-out forwards',
         'slide-up': 'slideUp 0.5s ease-out forwards',
+        'pulse-slow': 'pulse 3.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
       },
       keyframes: {
         fadeIn: {

@@ -1,17 +1,16 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Menu, X, Sun, Moon, ShieldCheck } from 'lucide-react';
-import { getInitials } from '../utils/validation';
+import { Menu, X, Sun, Moon, ShieldCheck, Terminal } from 'lucide-react';
 
 const NAV_ITEMS = [
-  { id: 'home', label: 'Home' },
-  { id: 'about', label: 'About' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'education', label: 'Education' },
-  { id: 'certifications', label: 'Certifications' },
-  { id: 'contact', label: 'Contact' },
+  { id: 'home', label: 'Home', num: '00' },
+  { id: 'about', label: 'About', num: '01' },
+  { id: 'skills', label: 'Skills', num: '02' },
+  { id: 'experience', label: 'Experience', num: '03' },
+  { id: 'projects', label: 'Projects', num: '04' },
+  { id: 'education', label: 'Education', num: '05' },
+  { id: 'certifications', label: 'Certs', num: '06' },
+  { id: 'contact', label: 'Contact', num: '07' },
 ];
 
 export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false }) {
@@ -54,40 +53,44 @@ export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false 
     }
   }
 
-  const name = personalInfo?.name || 'Portfolio';
+  const name = personalInfo?.name || 'Nahid Hasan';
+  const codeBrand = name.replace(/\s+/g, '');
 
   return (
     <header
       className={`sticky top-0 z-40 transition-all duration-200 ${
         scrolled
-          ? 'border-b border-slate-200/80 bg-white/85 shadow-sm backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-950/85'
-          : 'border-b border-transparent bg-slate-50/70 backdrop-blur-sm dark:bg-slate-950/70'
+          ? 'border-b border-slate-200/80 bg-white/85 shadow-sm backdrop-blur-md dark:border-slate-800/80 dark:bg-[#070b14]/85'
+          : 'border-b border-transparent bg-slate-50/75 backdrop-blur-sm dark:bg-[#070b14]/75'
       }`}
     >
-      <nav className="container-wide flex h-16 items-center justify-between" aria-label="Main navigation">
-        {/* Brand */}
+      <nav
+        className="container-wide flex h-16 items-center justify-between"
+        aria-label="Main navigation"
+      >
+        {/* Coding Brand */}
         <button
           type="button"
           onClick={() => scrollToSection('home')}
-          className="flex items-center gap-2.5 text-left focus:outline-none"
+          className="group flex items-center gap-2.5 text-left focus:outline-none"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 font-display text-sm font-bold text-white shadow-sm dark:bg-brand-500">
-            {getInitials(name)}
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-600 to-cyan-500 text-white shadow-sm shadow-brand-600/25 transition group-hover:scale-105">
+            <Terminal className="h-4 w-4" />
           </span>
           <div className="leading-tight">
-            <span className="block font-display text-sm font-bold text-slate-900 dark:text-white">
-              {name}
+            <span className="block font-mono text-sm font-bold text-slate-900 dark:text-white">
+              <span className="text-brand-600 dark:text-brand-400">&lt;</span>
+              {codeBrand}
+              <span className="text-cyan-600 dark:text-cyan-400"> /&gt;</span>
             </span>
-            {personalInfo?.designation && (
-              <span className="hidden text-[11px] font-medium text-slate-500 sm:block dark:text-slate-400">
-                {personalInfo.designation}
-              </span>
-            )}
+            <span className="hidden font-mono text-[10px] text-slate-500 sm:block dark:text-slate-400">
+              .NET · ASP.NET Core · C#
+            </span>
           </div>
         </button>
 
         {/* Desktop links */}
-        <ul className="hidden items-center gap-1 lg:flex">
+        <ul className="hidden items-center gap-0.5 lg:flex">
           {NAV_ITEMS.map((item) => {
             const active = activeId === item.id;
             return (
@@ -95,12 +98,15 @@ export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false 
                 <button
                   type="button"
                   onClick={() => scrollToSection(item.id)}
-                  className={`rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+                  className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 font-mono text-xs font-medium transition ${
                     active
                       ? 'bg-brand-50 text-brand-700 dark:bg-brand-500/15 dark:text-brand-300'
-                      : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-white'
+                      : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800/70 dark:hover:text-white'
                   }`}
                 >
+                  <span className="text-[10px] text-cyan-600/80 dark:text-cyan-400/80">
+                    {item.num}.
+                  </span>
                   {item.label}
                 </button>
               </li>
@@ -113,7 +119,7 @@ export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false 
           <button
             type="button"
             onClick={toggleTheme}
-            className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 transition hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 transition hover:border-brand-300 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500/50 dark:hover:bg-slate-800"
             aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
             title={isDark ? 'Light mode' : 'Dark mode'}
           >
@@ -123,7 +129,7 @@ export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false 
           {!previewMode && (
             <Link
               to="/admin"
-              className="hidden items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-brand-300 hover:text-brand-700 sm:inline-flex dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500/50 dark:hover:text-brand-300"
+              className="hidden items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 font-mono text-xs font-semibold text-slate-700 transition hover:border-brand-400 hover:text-brand-700 sm:inline-flex dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500/50 dark:hover:text-brand-300"
               title="Open Admin Panel"
             >
               <ShieldCheck className="h-3.5 w-3.5 text-brand-600 dark:text-brand-400" />
@@ -144,19 +150,20 @@ export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false 
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="border-t border-slate-200 bg-white px-4 py-3 lg:hidden dark:border-slate-800 dark:bg-slate-950">
+        <div className="border-t border-slate-200 bg-white px-4 py-3 lg:hidden dark:border-slate-800 dark:bg-[#070b14]">
           <ul className="grid grid-cols-2 gap-1.5">
             {NAV_ITEMS.map((item) => (
               <li key={item.id}>
                 <button
                   type="button"
                   onClick={() => scrollToSection(item.id)}
-                  className={`w-full rounded-xl px-3 py-2 text-left text-sm font-medium transition ${
+                  className={`flex w-full items-center gap-1.5 rounded-xl px-3 py-2 text-left font-mono text-xs font-medium transition ${
                     activeId === item.id
                       ? 'bg-brand-50 text-brand-700 dark:bg-brand-500/15 dark:text-brand-300'
                       : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
                   }`}
                 >
+                  <span className="text-[10px] text-cyan-500">{item.num}.</span>
                   {item.label}
                 </button>
               </li>
@@ -167,7 +174,7 @@ export function Navbar({ personalInfo, isDark, toggleTheme, previewMode = false 
               <Link
                 to="/admin"
                 onClick={() => setMenuOpen(false)}
-                className="btn-secondary w-full justify-center py-2 text-xs"
+                className="btn-secondary w-full justify-center py-2 font-mono text-xs"
               >
                 <ShieldCheck className="h-4 w-4 text-brand-600 dark:text-brand-400" />
                 Admin Panel

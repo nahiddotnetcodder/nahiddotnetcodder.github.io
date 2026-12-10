@@ -3,7 +3,7 @@ import { Footer } from '../components/Footer';
 
 export function PublicLayout({ data, isDark, toggleTheme, previewMode = false, children }) {
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900 dark:bg-[#070b14] dark:text-slate-100">
       <Navbar
         personalInfo={data?.personalInfo}
         isDark={isDark}

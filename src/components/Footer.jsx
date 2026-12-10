@@ -8,14 +8,16 @@ export function Footer({ data, previewMode = false }) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-slate-200/80 bg-white py-10 dark:border-slate-800/80 dark:bg-slate-950">
+    <footer className="border-t border-slate-200/80 bg-white py-10 dark:border-slate-800/80 dark:bg-[#070b14]">
       <div className="container-wide flex flex-col items-center justify-between gap-6 sm:flex-row">
         <div className="text-center sm:text-left">
-          <p className="font-display text-sm font-bold text-slate-900 dark:text-white">
-            {info.name || 'Personal Portfolio'}
+          <p className="font-mono text-sm font-bold text-slate-900 dark:text-white">
+            <span className="text-brand-600 dark:text-brand-400">&lt;</span>
+            {(info.name || 'Nahid Hasan').replace(/\s+/g, '')}
+            <span className="text-cyan-600 dark:text-cyan-400"> /&gt;</span>
           </p>
-          <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-            © {year} {info.name || 'Portfolio Owner'}. All rights reserved.
+          <p className="mt-1 font-mono text-xs text-slate-500 dark:text-slate-400">
+            © {year} {info.name || 'Nahid Hasan'} · Software Engineer (.NET &amp; ASP.NET Core)
           </p>
         </div>
 
