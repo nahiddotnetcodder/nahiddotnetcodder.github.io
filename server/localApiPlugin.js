@@ -12,8 +12,8 @@ import crypto from 'node:crypto';
 const COOKIE_NAME = 'portfolio_admin_session';
 const SESSION_TTL_SEC = 60 * 60 * 8;
 const ALLOWED_CATEGORIES = new Set(['profile', 'projects', 'certificates', 'resume']);
-const MAX_IMAGE_BYTES = 2 * 1024 * 1024;
-const MAX_RESUME_BYTES = 5 * 1024 * 1024;
+const MAX_IMAGE_BYTES = 25 * 1024 * 1024;
+const MAX_RESUME_BYTES = 20 * 1024 * 1024;
 
 export function localApiPlugin() {
   const rateBuckets = new Map();
@@ -132,7 +132,7 @@ export function localApiPlugin() {
 
           // POST /api/upload
           if (urlObj.pathname === '/api/upload' && req.method === 'POST') {
-            const body = await readJsonBody(req, 8 * 1024 * 1024);
+            const body = await readJsonBody(req, 40 * 1024 * 1024);
             const category = String(body?.category || '').trim().toLowerCase();
             if (!ALLOWED_CATEGORIES.has(category)) {
               return sendJson(res, 400, { error: 'Invalid upload category.' });

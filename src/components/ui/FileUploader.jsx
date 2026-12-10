@@ -4,6 +4,86 @@ import { portfolioApi } from '../../services/api';
 import { resolveAssetUrl } from '../../services/githubService';
 import { UPLOAD_LIMITS, validateUploadFile } from '../../utils/validation';
 
+/**
+ * Automatically optimizes large camera/phone photos (e.g. 10–50 MB Samsung photos)
+ * to crisp web-ready dimensions while preserving quality and aspect ratio, so any
+ * image uploads quickly without hitting size limits.
+ */
+async function optimizeImageForUpload(file, category) {
+  if (!file || file.type === 'image/gif') return file;
+
+  const maxDimension = category === 'profile' ? 1200 : 1920;
+  const skipThresholdBytes = 1.2 * 1024 * 1024; // Keep small web images untouched
+
+  try {
+    const img = await loadImageFromFile(file);
+    const { naturalWidth: w, naturalHeight: h } = img;
+    if (!w || !h) return file;
+
+    const needsResize = w > maxDimension || h > maxDimension;
+    const isStandardType =
+      file.type === 'image/jpeg' || file.type === 'image/png' || file.type === 'image/webp';
+
+    if (!needsResize && file.size <= skipThresholdBytes && isStandardType) {
+      return file;
+    }
+
+    const scale = Math.min(1, maxDimension / Math.max(w, h));
+    const targetW = Math.max(1, Math.round(w * scale));
+    const targetH = Math.max(1, Math.round(h * scale));
+
+    const canvas = document.createElement('canvas');
+    canvas.width = targetW;
+    canvas.height = targetH;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return file;
+
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(img, 0, 0, targetW, targetH);
+
+    // Prefer WebP for crisp quality & tiny footprint, fallback to JPEG
+    const preferredMime = file.type === 'image/png' && !needsResize ? 'image/png' : 'image/jpeg';
+    let blob = await canvasToBlob(canvas, preferredMime, 0.88);
+    if (!blob) blob = await canvasToBlob(canvas, 'image/jpeg', 0.85);
+    if (!blob) return file;
+
+    // If still larger than 4 MB (very rare), step down quality slightly
+    if (blob.size > 4 * 1024 * 1024) {
+      const smaller = await canvasToBlob(canvas, 'image/jpeg', 0.78);
+      if (smaller) blob = smaller;
+    }
+
+    const ext = blob.type === 'image/png' ? 'png' : blob.type === 'image/webp' ? 'webp' : 'jpg';
+    const baseName = file.name.replace(/\.[^/.]+$/, '') || 'photo';
+    return new File([blob], `${baseName}.${ext}`, { type: blob.type });
+  } catch {
+    return file;
+  }
+}
+
+function loadImageFromFile(file) {
+  return new Promise((resolve, reject) => {
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    img.onload = () => {
+      URL.revokeObjectURL(url);
+      resolve(img);
+    };
+    img.onerror = (err) => {
+      URL.revokeObjectURL(url);
+      reject(err);
+    };
+    img.src = url;
+  });
+}
+
+function canvasToBlob(canvas, mime, quality) {
+  return new Promise((resolve) => {
+    canvas.toBlob((b) => resolve(b), mime, quality);
+  });
+}
+
 export function FileUploader({
   label,
   category = 'profile',
@@ -41,7 +121,9 @@ export function FileUploader({
     setUploading(true);
     try {
       const previousPath = value;
-      const result = await portfolioApi.uploadFile({ file, category });
+      const uploadTarget =
+        kind === 'image' ? await optimizeImageForUpload(file, category) : file;
+      const result = await portfolioApi.uploadFile({ file: uploadTarget, category });
       onChange?.(result.path);
       onNotify?.(`Uploaded successfully to ${result.path}`, 'success');
 
@@ -74,7 +156,6 @@ export function FileUploader({
       onChange?.('');
       onNotify?.('File removed.', 'info');
     } catch (err) {
-      // Still allow clearing the reference even if file was already removed externally
       onChange?.('');
       onNotify?.(err.message || 'Reference cleared.', 'info');
     } finally {
@@ -136,7 +217,7 @@ export function FileUploader({
               className="btn-secondary py-2 text-xs"
             >
               <Upload className="h-3.5 w-3.5" />
-              {uploading ? 'Uploading...' : value ? 'Replace File' : 'Upload File'}
+              {uploading ? 'Optimizing & Uploading...' : value ? 'Replace File' : 'Upload File'}
             </button>
 
             {value && (

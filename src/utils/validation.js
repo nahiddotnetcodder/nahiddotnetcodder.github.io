@@ -1,15 +1,15 @@
 export const UPLOAD_LIMITS = {
   image: {
-    maxBytes: 2 * 1024 * 1024, // 2 MB
+    maxBytes: Infinity, // No size limit — large phone photos are auto-optimized before upload
     allowedTypes: ['image/jpeg', 'image/png', 'image/webp', 'image/gif'],
-    acceptAttr: 'image/jpeg,image/png,image/webp,image/gif',
-    label: 'JPG, PNG, WebP, or GIF (max 2 MB)',
+    acceptAttr: 'image/jpeg,image/png,image/webp,image/gif,image/*',
+    label: 'JPG, PNG, WebP, or GIF (any size — auto-optimized)',
   },
   resume: {
-    maxBytes: 5 * 1024 * 1024, // 5 MB
+    maxBytes: 20 * 1024 * 1024, // 20 MB
     allowedTypes: ['application/pdf'],
     acceptAttr: 'application/pdf',
-    label: 'PDF document (max 5 MB)',
+    label: 'PDF document (max 20 MB)',
   },
 };
 
@@ -34,10 +34,11 @@ export function isValidEmail(email) {
 export function validateUploadFile(file, kind = 'image') {
   const rules = UPLOAD_LIMITS[kind] || UPLOAD_LIMITS.image;
   if (!file) return 'Please select a file.';
-  if (!rules.allowedTypes.includes(file.type)) {
+  const isImage = kind === 'image' && String(file.type || '').startsWith('image/');
+  if (!isImage && !rules.allowedTypes.includes(file.type)) {
     return `Unsupported file type. Allowed: ${rules.label}.`;
   }
-  if (file.size > rules.maxBytes) {
+  if (Number.isFinite(rules.maxBytes) && file.size > rules.maxBytes) {
     const maxMb = (rules.maxBytes / (1024 * 1024)).toFixed(0);
     return `File is too large. Maximum allowed size is ${maxMb} MB.`;
   }

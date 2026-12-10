@@ -16,8 +16,8 @@ const SESSION_TTL_SECONDS = 60 * 60 * 8; // 8 hours
 const DB_REPO_PATH = 'public/db.json';
 const ALLOWED_CATEGORIES = new Set(['profile', 'projects', 'certificates', 'resume']);
 
-const MAX_IMAGE_BYTES = 2 * 1024 * 1024; // 2 MB
-const MAX_RESUME_BYTES = 5 * 1024 * 1024; // 5 MB
+const MAX_IMAGE_BYTES = 25 * 1024 * 1024; // 25 MB
+const MAX_RESUME_BYTES = 20 * 1024 * 1024; // 20 MB
 const MAX_JSON_BYTES = 512 * 1024; // 512 KB
 
 // Per-isolate sliding-window rate limiter (works out of the box without extra bindings)
