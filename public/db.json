@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 5,
-    "updatedAt": "2026-12-12T15:21:12.730Z"
+    "version": 6,
+    "updatedAt": "2026-12-12T18:58:52.655Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
@@ -191,22 +191,6 @@
         "Reporting"
       ],
       "liveUrl": "",
-      "githubUrl": "",
-      "featured": false
-    },
-    {
-      "id": 5,
-      "title": "Code Technologies — Corporate Website",
-      "description": "Official corporate website designed and developed for Code Technologies showcasing company profile, mission & vision, software services, and contact portals with a clean responsive layout.",
-      "image": "",
-      "tags": [
-        "HTML5",
-        "CSS3",
-        "Bootstrap",
-        "JavaScript",
-        "Frontend"
-      ],
-      "liveUrl": "https://codetech.com.bd/",
       "githubUrl": "",
       "featured": false
     },
