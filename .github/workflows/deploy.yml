@@ -3,11 +3,7 @@ name: Deploy Portfolio to GitHub Pages
 on:
   push:
     branches: ["main"]
-    # Avoid unnecessary rebuilds when Admin Panel updates db.json or uploads assets.
-    # The live frontend fetches updated content dynamically from the Cloudflare Worker / GitHub.
     paths-ignore:
-      - "public/db.json"
-      - "public/uploads/**"
       - "README.md"
   workflow_dispatch:
 
