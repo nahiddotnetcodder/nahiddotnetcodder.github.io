@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 6,
-    "updatedAt": "2026-12-12T18:58:52.655Z"
+    "version": 7,
+    "updatedAt": "2026-12-12T19:01:54.030Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
@@ -235,7 +235,7 @@
       "institution": "Dhaka International University",
       "degree": "B.Sc. in Engineering",
       "field": "Computer Science & Engineering",
-      "startDate": "2023",
+      "startDate": "2024",
       "endDate": "Present",
       "grade": "Session 2023–24",
       "description": "Pursuing Bachelor of Science in Computer Science & Engineering with focus on software architecture, algorithms, and enterprise systems."
