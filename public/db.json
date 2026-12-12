@@ -1,11 +1,11 @@
 {
   "meta": {
-    "version": 3,
-    "updatedAt": "2026-12-10T19:09:02.831Z"
+    "version": 4,
+    "updatedAt": "2026-12-12T14:30:05.663Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
-    "designation": "Software Engineer (ASP.NET Core & Full-Stack .NET)",
+    "designation": "Software Engineer (ASP.NET & VAT Expart)",
     "tagline": "Architecting scalable enterprise ERP, VAT, POS, and web applications with C#, ASP.NET Core, Web API, MSSQL Server, Dapper, and Angular.",
     "availability": "Software Engineer @ UY Systems Ltd · 3+ Years .NET Experience",
     "email": "nahid.rover25@gmail.com",
