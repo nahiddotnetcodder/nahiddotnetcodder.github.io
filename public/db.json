@@ -1,19 +1,19 @@
 {
   "meta": {
-    "version": 4,
-    "updatedAt": "2026-12-12T14:30:05.663Z"
+    "version": 5,
+    "updatedAt": "2026-12-12T15:21:12.730Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
     "designation": "Software Engineer (ASP.NET & VAT Expart)",
-    "tagline": "Architecting scalable enterprise ERP, VAT, POS, and web applications with C#, ASP.NET Core, Web API, MSSQL Server, Dapper, and Angular.",
-    "availability": "Software Engineer @ UY Systems Ltd · 3+ Years .NET Experience",
+    "tagline": "Architecting scalable enterprise ERP, VAT, POS, and web applications with C#, ASP.NET Core, Web API, MSSQL Server, Dapper, Angular & AngularJs.",
+    "availability": "Software Engineer @ UY Systems Ltd · 4+ Years .NET Experience",
     "email": "nahid.rover25@gmail.com",
     "phone": "+880 1757-944455",
     "location": "Gulshan-2, Dhaka, Bangladesh",
     "profileImage": "/uploads/profile/whatsapp-image-2026-12-11-at-1-00-28-am-1796929734918-u7yci0.jpg",
     "resume": "",
-    "about": "Results-oriented Software Engineer with 3+ years of hands-on production experience building enterprise-grade software using C#, ASP.NET Core, ASP.NET Framework, RESTful Web APIs, and WinForms. I specialize in end-to-end business systems including VAT Management, Restaurant & Hotel ERP, Point of Sales (POS), Inventory, Accounting, and HR modules.\n\nPassionate about clean, maintainable code and scalable architecture — applying Repository Pattern, CQRS, Dapper, Entity Framework Core, and optimized Microsoft SQL Server queries alongside modern Angular, AngularJS, TypeScript, and responsive UI engineering."
+    "about": "Results-oriented Software Engineer with 4+ years of hands-on production experience building enterprise-grade software using C#, ASP.NET Core, ASP.NET Framework, RESTful Web APIs, and WinForms. I specialize in end-to-end business systems including VAT Management, Restaurant & Hotel ERP, Point of Sales (POS), Inventory, Accounting, and HR modules.\n\nPassionate about clean, maintainable code and scalable architecture — applying Repository Pattern, CQRS, Dapper, Entity Framework Core, and optimized Microsoft SQL Server queries alongside modern Angular, AngularJS, TypeScript, and responsive UI engineering."
   },
   "skills": [
     {
