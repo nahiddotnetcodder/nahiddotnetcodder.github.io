@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 14,
-    "updatedAt": "2026-12-13T04:01:31.492Z"
+    "version": 15,
+    "updatedAt": "2026-12-13T04:02:00.964Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
@@ -198,7 +198,7 @@
       "id": 6,
       "title": "Produstry — Construction Web Portal",
       "description": "Responsive building construction business website crafted with raw JavaScript and jQuery plugins featuring animated counters, interactive Slick Slider showcases, and modern UI sections.",
-      "image": "",
+      "image": "/uploads/projects/screenshot-2026-12-13-095945-1797134516240-4h0e67.png",
       "tags": [
         "HTML5",
         "CSS3",
