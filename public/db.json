@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 13,
-    "updatedAt": "2026-12-13T04:01:02.085Z"
+    "version": 14,
+    "updatedAt": "2026-12-13T04:01:31.492Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
@@ -215,7 +215,7 @@
       "id": 7,
       "title": "Bishal Tours & Travels",
       "description": "Responsive travel and tour booking showcase website built with HTML5, CSS3, Bootstrap, JavaScript, and jQuery for exploring destinations and travel packages.",
-      "image": "/uploads/projects/screenshot-2026-12-13-095945-1797134455917-r3le1x.png",
+      "image": "",
       "tags": [
         "HTML5",
         "CSS3",
