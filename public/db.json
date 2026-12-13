@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 15,
-    "updatedAt": "2026-12-13T04:02:00.964Z"
+    "version": 16,
+    "updatedAt": "2026-12-13T04:07:44.922Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
@@ -126,7 +126,7 @@
       "id": 1,
       "title": "VAT Management Software",
       "description": "Enterprise VAT Management System built with ASP.NET Framework and AngularJS. Covers end-to-end Sales Management, Inventory Management, Material Management, Accounting & Finance, General Setup, VAT Compliance, and Report Management backed by Dapper and MSSQL Server.",
-      "image": "",
+      "image": "/uploads/projects/screenshot-2026-12-13-100718-1797134858838-i5v62m.png",
       "tags": [
         "ASP.NET Framework",
         "C#",
