@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 9,
-    "updatedAt": "2026-12-13T03:42:07.867Z"
+    "version": 10,
+    "updatedAt": "2026-12-13T03:42:58.364Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
@@ -268,7 +268,7 @@
       "issuer": "IsDB-BISEW (Agargaon, Dhaka)",
       "issueDate": "2021",
       "expiryDate": "",
-      "credentialId": "",
+      "credentialId": "Round-52",
       "credentialUrl": "https://www.isdb-bisew.org/",
       "image": ""
     },
