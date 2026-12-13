@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 8,
-    "updatedAt": "2026-12-12T19:06:03.751Z"
+    "version": 9,
+    "updatedAt": "2026-12-13T03:42:07.867Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
@@ -278,8 +278,8 @@
       "issuer": "Creative IT Institute (Dhanmondi, Dhaka)",
       "issueDate": "2021",
       "expiryDate": "",
-      "credentialId": "",
-      "credentialUrl": "",
+      "credentialId": "RWD-2201",
+      "credentialUrl": "https://www.creativeitinstitute.com/",
       "image": ""
     },
     {
