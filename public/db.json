@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 11,
-    "updatedAt": "2026-12-13T03:54:52.505Z"
+    "version": 12,
+    "updatedAt": "2026-12-13T03:58:59.421Z"
   },
   "personalInfo": {
     "name": "Nahid Hasan",
@@ -141,6 +141,23 @@
       "featured": true
     },
     {
+      "id": 4,
+      "title": "Restaurant POS (Desktop)",
+      "description": "High-speed Windows desktop Point of Sales software built with .NET WinForms v4.8 and MSSQL Server. Handles product stock tracking, customer types, table selection, re-order and cancellation workflows, Kitchen Display, role-wise menu permissions, CRM, payments, and sales reporting.",
+      "image": "/uploads/projects/screenshot-2026-12-13-095818-1797134328873-ltbcf2.png",
+      "tags": [
+        "C#",
+        "WinForms 4.8",
+        "MSSQL Server",
+        "POS",
+        "CRM",
+        "Reporting"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
       "id": 2,
       "title": "Hotel Management System",
       "description": "Comprehensive web-based Hotel ERP engineered on ASP.NET Core 6.0 Web API & MVC. Integrates Front Office, Housekeeping, Restaurant Sales, Store & Inventory, Human Resource (HR), Banquet, Sales & Marketing, Accounting, and Recipe Management.",
@@ -176,23 +193,6 @@
       "liveUrl": "",
       "githubUrl": "",
       "featured": true
-    },
-    {
-      "id": 4,
-      "title": "Restaurant POS (Desktop)",
-      "description": "High-speed Windows desktop Point of Sales software built with .NET WinForms v4.8 and MSSQL Server. Handles product stock tracking, customer types, table selection, re-order and cancellation workflows, Kitchen Display, role-wise menu permissions, CRM, payments, and sales reporting.",
-      "image": "",
-      "tags": [
-        "C#",
-        "WinForms 4.8",
-        "MSSQL Server",
-        "POS",
-        "CRM",
-        "Reporting"
-      ],
-      "liveUrl": "",
-      "githubUrl": "",
-      "featured": false
     },
     {
       "id": 6,
